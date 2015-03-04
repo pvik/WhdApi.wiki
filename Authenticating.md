@@ -1,7 +1,7 @@
 # Authenticating
 
 There are three way to instantiate the `WhdAuth` object.
-The enumeration `com.whd.Util.WHD_AUTH_TYPE` defines the three methods.
+The enumeration `com.whd.Util.WHD_AUTH_TYPE` defines the three types.
 
 ## Using password and username
 
@@ -42,3 +42,7 @@ If you already have a SessionKey and want to reuse it
 ```
 
 ## Using API Key
+
+```java
+        WhdAuth auth = new WhdAuth(uri, WHD_AUTH_TYPE.API_KEY, username, apikey);
+```
