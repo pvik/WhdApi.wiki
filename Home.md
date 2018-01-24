@@ -9,6 +9,8 @@ The API is based on the [SolarWinds Web Help Desk REST API documentation for 12.
 ## Basic Usage
 [Authenticating](https://github.com/pvik/WhdApi/wiki/Authenticating)
 
+_All the folowing topics assume you have a valid `WhdAuth` object_
+
 [Server Objects](https://github.com/pvik/WhdApi/wiki/Server_Objects)
 
 [Tickets](https://github.com/pvik/WhdApi/wiki/Tickets)
