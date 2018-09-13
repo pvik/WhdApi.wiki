@@ -35,7 +35,9 @@ The enumeration `com.whd.Util.WHD_AUTH_TYPE` defines the three types.
         }
 ```
 
-If you already have a SessionKey and want to reuse it
+If you already have a SessionKey and want to reuse it.
+
+**Note** Session Keys expire after 30 minutes of inactivity.
 
 ```java
         WhdAuth auth = new WhdAuth(uri, WHD_AUTH_TYPE.SESSION_KEY, username, sessionkey);
